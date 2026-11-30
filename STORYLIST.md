@@ -12,7 +12,7 @@ Leads (event test passed for each; audit in SOURCES.md):
 
 Middle:
 4. Israel approves first international force for Gaza (ME, OFFICIAL)
-5. Russia–Ukraine drone war, Sunday's counts labelled (EU, REPORTED)
+5. Russia–Ukraine record drone barrages, both counts labelled (EU, REPORTED)
 6. Houthis say they struck Jeddah port (ME, CLAIM)
 7. Pakistan to send troops to Saudi Arabia (APAC, OFFICIAL)
 8. Albania protests violent for a second day (EU, CONFIRMED)
@@ -31,21 +31,13 @@ Deliberate choices:
 - OPEC+ is a decision to hold, not a lead shape; middle tier.
 - Taiwan's election is Saturday's event: the page carries Sunday's
   Beijing reaction and names the election in DATE CHECK.
+- Stage 2 (30 Nov): six prior-day briefs moved to DATE CHECK (United
+  Fidelity, the Afghan school blast, Mike Love, Borgu, India's Bisleri
+  water filing, the Air Force Cloud One breach); Spain's final count
+  (PP 132, bloc 184) and Sunday's drone (1,017) and Myanmar (about 50)
+  figures replace stage 1's; seven Sunday briefs added (Davis Cup,
+  Shenzhou-23, Iran's ministry overhaul, Crete, Sudan, Georgia,
+  Bangladesh). Three further audited additions were cut for space —
+  see SOURCES.md.
 - US figures: Sunday has no US session; no market close is claimed
   anywhere on the page.
-
-Stage-2 update pass (30 Nov):
-- Spain corrected to the final count: PP 132, right bloc 184 seats.
-- Drone card and Myanmar card carry Sunday's figures (1,017 claimed
-  downed; toll about 50).
-- Six stage-1 briefs whose substance was Friday/Saturday (United
-  Fidelity, Afghan school blast, Mike Love, Borgu, India bottled
-  water, US Air Force Cloud One) were moved to DATE CHECK; the DWP
-  and Los Angeles briefs were reworded around their Sunday
-  developments (outage continuing; aftershocks).
-- Seven Sunday briefs added (Davis Cup, Shenzhou-23, Iran intelligence
-  overhaul, Crete migrants, Sudan drone strikes, Georgia rally,
-  Bangladesh clashes) and the Princess Kate brief was replaced by the
-  White House / Nvidia item. Two further audited additions (Coca-Cola
-  Philippines picket, CENTCOM mine-vessel claim) were cut for page
-  height, in the audit's tail priority order.

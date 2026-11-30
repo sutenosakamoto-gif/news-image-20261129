@@ -438,7 +438,7 @@ def qa_check():
         if probe.textlength(cap, font=f_cap) > cell_w - 4:
             problems.append("figure caption too wide: %s" % cap)
     # self-contradiction guard: no DATE CHECK keyword may reappear
-    # as a featured headline's claim of the day, nor in the briefs
+    # as a featured headline's or a brief's claim of the day
     heads = " ".join(i["head"] for i in day.FEATURED)
     heads += " " + " ".join(h for _, h in day.BRIEFS)
     for kw in ("GTA VI", "Falklands", "Honduras", "United Fidelity",

@@ -127,12 +127,12 @@ TIMELINE = [
     ("MIDDAY", "Pakistan announces Saudi deployment"),
     ("AFTERNOON", "OPEC+ holds 2027 targets"),
     ("AFTERNOON", "France win Nations final 40\u201334"),
-    ("AFTERNOON", "Crete migrant influx \u2018most difficult\u2019"),
     ("EVENING", "Israel approves Gaza force pilot"),
-    ("EVENING", "Italy win Davis Cup 2\u20131"),
     ("19:00", "Spain\u2019s polls close; count begins"),
     ("NIGHT", "PP + Vox pass 176 seats"),
     ("NIGHT", "S\u00e1nchez concedes defeat"),
+    ("AFTERNOON", "Crete migrant influx \u2018most difficult\u2019"),
+    ("EVENING", "Italy win Davis Cup 2\u20131"),
 ]
 
 # Dated exclusions: day label, then what happened and why it is not
@@ -147,11 +147,11 @@ DATECHECK = [
      "reported Sunday is #9)."),
     ("SAT 28 NOV",
      "LA\u2019s M5.0 quake and the Delta go-around; Afghan school blast "
-     "kills 10, wounds 110; Mike Love dies at 85."),
+     "kills 10, wounds 110; Mike Love dies at 85; DWP confirms its "
+     "outage was a deliberate cyberattack."),
     ("SAT 28 NOV",
-     "DWP confirms its outage was a deliberate cyberattack; Japan\u2019s "
-     "births rise for the first time in 11 years; Borgu attack kills "
-     "14 in Nigeria."),
+     "Japan\u2019s births rise for the first time in 11 years; Borgu "
+     "attack kills 14 in Nigeria."),
     ("FRI\u2013SAT",
      "Rivers overflow in Peru and Ecuador as a powerful El Ni\u00f1o "
      "drenches the region."),
@@ -159,15 +159,15 @@ DATECHECK = [
      "GTA VI first-week sales estimates published; Germany\u2019s "
      "parliament passes the 2027 budget."),
     ("FRI 27 NOV",
-     "United Fidelity Bank seized \u2014 biggest US failure since 2024. "
-     "WHO measles report \u2014 Friday\u2019s, not Sunday\u2019s news. Air Force "
-     "Cloud One breach first reported Friday."),
-    ("NOT YET",
-     "Duterte\u2019s ICC trial opens Monday 30 Nov; Kim Jong Un\u2019s China "
-     "visit, announced for Monday 30 Nov; Seoul says it is monitoring."),
+     "United Fidelity Bank seized \u2014 biggest US failure since 2024; "
+     "WHO measles report: deaths at a historic low; US Air Force "
+     "Cloud One breach disclosed."),
     ("MON 30 NOV",
      "Reuters first reports India\u2019s Bisleri unsafe-water court "
      "filing (filed Nov 26)."),
+    ("NOT YET",
+     "Duterte\u2019s ICC trial opens Monday 30 Nov; Kim Jong Un\u2019s China "
+     "visit, announced for Monday 30 Nov; Seoul says it is monitoring."),
     ("UNVERIFIED",
      "Viral claims of a total Hormuz closure go beyond the wires\u2019 "
      "mine-strike reports \u2014 not used."),
