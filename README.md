@@ -15,3 +15,6 @@ Built at build time: `content.py` holds the day's verified stories,
 `render.py` draws the page with PIL and real OFL fonts into `page.png`,
 and `main.py` copies that finished image to `/output/entry.png`.
 `STORYLIST.md` records the selection and `SOURCES.md` the sources.
+
+Fonts used at build time (not shipped): Noto Serif Display and Noto Sans,
+under the SIL Open Font License 1.1.
