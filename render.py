@@ -94,7 +94,7 @@ def scene_bars(d, x0, y0, x1, y1):
     mx = x0 + 14 + (x1 - x0 - 28) * 176 / 350
     d.line([(mx, y0 + 6), (mx, y1 - 16)], fill=RED, width=2)
     d.text((mx - 9, y1 - 14), "176", font=typeface(SANS_B, 10), fill=RED)
-    for i, (frac, col) in enumerate([(186 / 350, (28, 68, 128)),
+    for i, (frac, col) in enumerate([(184 / 350, (28, 68, 128)),
                                      (116 / 350, (178, 34, 28)),
                                      (52 / 350, (40, 120, 70))]):
         by = y0 + 10 + i * 15
@@ -438,9 +438,11 @@ def qa_check():
         if probe.textlength(cap, font=f_cap) > cell_w - 4:
             problems.append("figure caption too wide: %s" % cap)
     # self-contradiction guard: no DATE CHECK keyword may reappear
-    # as a featured headline's claim of the day
+    # as a featured headline's claim of the day, nor in the briefs
     heads = " ".join(i["head"] for i in day.FEATURED)
-    for kw in ("GTA VI", "Falklands", "Honduras"):
+    heads += " " + " ".join(h for _, h in day.BRIEFS)
+    for kw in ("GTA VI", "Falklands", "Honduras", "United Fidelity",
+               "Afghan", "Mike Love", "Borgu", "Cloud One", "Bisleri"):
         if kw in heads:
             problems.append("DATE CHECK item featured: %s" % kw)
     if problems:
